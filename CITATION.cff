@@ -9,6 +9,7 @@ authors:
 url: "https://github.com/vinhnguyen3455/corrscore"
 license: MIT
 version: 0.1.2
+doi: 10.5281/zenodo.23078623
 date-released: 2026-10-01
 preferred-citation:
   type: unpublished
