@@ -96,11 +96,24 @@ decision behind each dependency.
 
 ## Citation
 
-A companion paper describing the package's design and methodology is available as a working
-paper on SSRN: [Nguyen (2026), "corrscore: Matrix-Aware Proper Scoring Rules and Significance
-Testing for Correlation and Covariance Forecasts in
-Python"](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7358478). See
+The companion paper describing the package's design and methodology is published in the
+*Journal of Reproducible Statistics*: Nguyen, V. (2026), "corrscore: Matrix-Aware Proper Scoring
+Rules and Significance Testing for Correlation and Covariance Forecasts in Python", vol. 1, no. 3.
+[doi:10.68365/jrepstat.2026.3](https://doi.org/10.68365/jrepstat.2026.3). See
 [`CITATION.cff`](CITATION.cff) for a machine-readable citation.
+
+```bibtex
+@article{nguyen2026corrscore,
+  author  = {Nguyen, Vinh},
+  title   = {corrscore: Matrix-Aware Proper Scoring Rules and Significance Testing for Correlation and Covariance Forecasts in Python},
+  journal = {Journal of Reproducible Statistics},
+  volume  = {1},
+  number  = {3},
+  year    = {2026},
+  doi     = {10.68365/jrepstat.2026.3},
+  url     = {https://doi.org/10.68365/jrepstat.2026.3}
+}
+```
 
 ## Development
 

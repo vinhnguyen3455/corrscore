@@ -29,6 +29,11 @@ classifiers = [
     "Topic :: Scientific/Engineering :: Mathematics",
 ]
 
+[project.urls]
+Homepage = "https://github.com/vinhnguyen3455/corrscore"
+Repository = "https://github.com/vinhnguyen3455/corrscore"
+Paper = "https://doi.org/10.68365/jrepstat.2026.3"
+
 [project.optional-dependencies]
 dev = [
     "pytest>=8",

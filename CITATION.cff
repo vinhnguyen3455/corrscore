@@ -12,12 +12,15 @@ version: 0.1.2
 doi: 10.5281/zenodo.23078623
 date-released: 2026-10-01
 preferred-citation:
-  type: unpublished
+  type: article
   title: "corrscore: Matrix-Aware Proper Scoring Rules and Significance Testing for Correlation and Covariance Forecasts in Python"
   authors:
     - family-names: Nguyen
       given-names: Vinh
       orcid: "https://orcid.org/0009-0002-8227-5560"
+  journal: "Journal of Reproducible Statistics"
+  volume: 1
+  number: "3"
   year: 2026
-  url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7358478"
-  notes: "Working paper, SSRN. Also pending submission to arXiv (q-fin.CP) -- update this record with the arXiv identifier once endorsement clears."
+  doi: "10.68365/jrepstat.2026.3"
+  url: "https://doi.org/10.68365/jrepstat.2026.3"
